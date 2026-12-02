@@ -23,6 +23,7 @@ The pose model (`yolo11m-pose.pt`, 40 MB) downloads on first use.
 
 ## A session, start to finish
 
+0. Film it: see [FILMING.md](FILMING.md) for camera setup, clothing/markers and the recording sequence.
 1. Put videos in `videos/` and clinic report PDFs in `reports/`.
 2. Make a contact sheet and note the seconds of each clean rear/front pass (skip overlay sections,
    turnarounds and tracking glitches):

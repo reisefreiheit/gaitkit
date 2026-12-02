@@ -1,15 +1,11 @@
-# TEMPLATE: put the October clinic videos in videos/ and check the segment times with
-#   gaitkit sheet videos/<file>.mp4
-# The clinic's layout was the same in December (rear pass, overlay, rear, front pass, overlay, front),
-# but the exact seconds in October's videos have not been checked against this file yet.
 name = "Clinic, 9 Oct 2026"
 date = "2026-10-09"
 place = "AHI clinic, treadmill"
 fixed_camera = true
-notes = "Flat, shod. Rear pass then front pass in each video; clinic overlay sections excluded."
+notes = "Flat, shod. Rear pass then front pass in each video; clinic overlay sections (5.1-10.0 s, 20.0-24.9 s) excluded. 6 km/h front pass 16.8-19.4 s excluded (checking watch, arm raised). Sagittal (side-view) videos not analysed: gaitkit handles rear/front views only. No clinic report PDFs for this session."
 
 [[clip]]
-file = "videos/OCTOBER_4.5_kmh.mp4"      # rename to the real file
+file = "videos/2026-10-09_45_kmh.mp4"
 speed = "4.5 km/h"
 fps = 30
   [[clip.segment]]
@@ -18,19 +14,19 @@ fps = 30
   end = 5.0
   [[clip.segment]]
   view = "rear"
-  start = 10.0
-  end = 15.0
+  start = 10.2
+  end = 14.9
   [[clip.segment]]
   view = "front"
   start = 15.1
-  end = 20.0
+  end = 19.9
   [[clip.segment]]
   view = "front"
-  start = 25.0
+  start = 25.1
   end = 29.9
 
 [[clip]]
-file = "videos/OCTOBER_6_kmh.mp4"        # rename to the real file
+file = "videos/2026-10-09_6_kmh.mp4"
 speed = "6 km/h"
 fps = 30
   [[clip.segment]]
@@ -39,13 +35,13 @@ fps = 30
   end = 5.0
   [[clip.segment]]
   view = "rear"
-  start = 10.0
-  end = 15.0
+  start = 10.2
+  end = 14.9
   [[clip.segment]]
   view = "front"
   start = 15.1
-  end = 20.0
+  end = 16.7
   [[clip.segment]]
   view = "front"
-  start = 25.0
+  start = 25.1
   end = 29.9
