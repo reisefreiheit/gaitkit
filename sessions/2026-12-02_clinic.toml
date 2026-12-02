@@ -1,0 +1,51 @@
+name = "Clinic, 2 Dec 2026 (shoe 2)"
+date = "2026-12-02"
+place = "AHI clinic, treadmill"
+fixed_camera = true
+notes = "Flat, shod ('Schuh 2'). Rear pass then front pass in each video; clinic overlay sections excluded."
+
+[report_pdf]
+"4.5 km/h" = "reports/Mansfield_Eric_45_Schuh_2.pdf"
+"6 km/h" = "reports/Mansfield_Eric_6_kmh_Schuh_2.pdf"
+
+[[clip]]
+file = "videos/Mansfield_Eric_45_kmh_Schuh_2.mp4"
+speed = "4.5 km/h"
+fps = 30            # source is 60 fps; every 2nd frame is used
+  [[clip.segment]]
+  view = "rear"
+  start = 1.6
+  end = 5.0
+  [[clip.segment]]
+  view = "rear"
+  start = 10.0
+  end = 15.0
+  [[clip.segment]]
+  view = "front"
+  start = 15.1
+  end = 20.0
+  [[clip.segment]]
+  view = "front"
+  start = 25.0
+  end = 29.9
+
+[[clip]]
+file = "videos/Mansfield_6_kmh_Schuh_2.mp4"
+speed = "6 km/h"
+fps = 30
+  [[clip.segment]]
+  view = "rear"
+  start = 1.6
+  end = 5.0
+  [[clip.segment]]
+  view = "rear"
+  start = 10.0
+  end = 15.0
+  [[clip.segment]]
+  view = "front"
+  start = 15.1
+  end = 20.0
+  [[clip.segment]]
+  view = "front"
+  start = 25.0
+  end = 29.9

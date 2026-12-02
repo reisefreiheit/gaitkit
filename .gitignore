@@ -1,0 +1,11 @@
+.venv/
+cache/
+out/
+videos/*
+!videos/.keep
+reports/*
+!reports/.keep
+*.pt
+__pycache__/
+.pytest_cache/
+*.egg-info/

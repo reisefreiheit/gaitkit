@@ -1,0 +1,113 @@
+session,trial,phase,report_side,frontal_camera,measure,limb,deg,note,source
+2 Dec 2026,4.5 km/h,Initial Contact,LT,posterior,Trunk lateral flexion (label RT),,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Contact,LT,posterior,Pelvic obliquity (label RT),,1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Contact,LT,posterior,Hip abduction L,L,-3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Contact,LT,posterior,Hip abduction R,R,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Loading Response,LT,posterior,Trunk lateral flexion (label RT),,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Loading Response,LT,posterior,Pelvic obliquity (label RT),,1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Loading Response,LT,posterior,Hip abduction L,L,-3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Loading Response,LT,posterior,Hip abduction R,R,4,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Stance,LT,posterior,Trunk lateral flexion (label RT),,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Stance,LT,posterior,Pelvic obliquity (label RT),,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Stance,LT,posterior,Hip abduction L,L,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Stance,LT,posterior,Hip abduction R,R,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Stance,LT,posterior,Trunk lateral flexion (label RT),,,Sign hidden under joint marker (magnitude 1),Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Stance,LT,posterior,Pelvic obliquity (label RT),,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Stance,LT,posterior,Hip abduction L,L,-1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Stance,LT,posterior,Hip abduction R,R,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Pre-Swing,LT,posterior,Trunk lateral flexion (label RT),,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Pre-Swing,LT,posterior,Pelvic obliquity (label RT),,-1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Pre-Swing,LT,posterior,Hip abduction L,L,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Pre-Swing,LT,posterior,Hip abduction R,R,-4,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Swing,LT,posterior,Trunk lateral flexion (label RT),,,Sign hidden under joint marker (magnitude 1),Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Swing,LT,posterior,Pelvic obliquity (label RT),,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Swing,LT,posterior,Hip abduction L,L,4,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Swing,LT,posterior,Hip abduction R,R,-3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Swing,LT,posterior,Trunk lateral flexion (label RT),,-1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Swing,LT,posterior,Pelvic obliquity (label RT),,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Swing,LT,posterior,Hip abduction L,L,4,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Swing,LT,posterior,Hip abduction R,R,-1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Swing,LT,posterior,Trunk lateral flexion (label RT),,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Swing,LT,posterior,Pelvic obliquity (label RT),,-1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Swing,LT,posterior,Hip abduction L,L,1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Swing,LT,posterior,Hip abduction R,R,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Contact,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Contact,RT,anterior,Hip abduction L,L,-3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Contact,RT,anterior,Hip abduction R,R,-1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Loading Response,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Loading Response,RT,anterior,Hip abduction L,L,2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Loading Response,RT,anterior,Hip abduction R,R,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Stance,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Stance,RT,anterior,Hip abduction L,L,0,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Stance,RT,anterior,Hip abduction R,R,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Stance,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Stance,RT,anterior,Hip abduction L,L,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Stance,RT,anterior,Hip abduction R,R,-2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Pre-Swing,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Pre-Swing,RT,anterior,Hip abduction L,L,-4,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Pre-Swing,RT,anterior,Hip abduction R,R,-4,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Swing,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Swing,RT,anterior,Hip abduction L,L,-5,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Initial Swing,RT,anterior,Hip abduction R,R,3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Swing,RT,anterior,Trunk lateral flexion (label RT),,2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Swing,RT,anterior,Hip abduction L,L,-1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Mid Swing,RT,anterior,Hip abduction R,R,-1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Swing,RT,anterior,Trunk lateral flexion (label RT),,2,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Swing,RT,anterior,Hip abduction L,L,1,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,4.5 km/h,Terminal Swing,RT,anterior,Hip abduction R,R,-3,,Mansfield_Eric_45_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Contact,LT,posterior,Trunk lateral flexion (label RT),,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Contact,LT,posterior,Pelvic obliquity (label RT),,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Contact,LT,posterior,Hip abduction L,L,-2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Contact,LT,posterior,Hip abduction R,R,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Loading Response,LT,posterior,Trunk lateral flexion (label RT),,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Loading Response,LT,posterior,Pelvic obliquity (label RT),,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Loading Response,LT,posterior,Hip abduction L,L,-4,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Loading Response,LT,posterior,Hip abduction R,R,3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Stance,LT,posterior,Trunk lateral flexion (label RT),,0,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Stance,LT,posterior,Pelvic obliquity (label RT),,-2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Stance,LT,posterior,Hip abduction L,L,1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Stance,LT,posterior,Hip abduction R,R,3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Stance,LT,posterior,Trunk lateral flexion (label RT),,,Sign hidden under joint marker (magnitude 1),Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Stance,LT,posterior,Pelvic obliquity (label RT),,-2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Stance,LT,posterior,Hip abduction L,L,0,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Stance,LT,posterior,Hip abduction R,R,1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Pre-Swing,LT,posterior,Trunk lateral flexion (label RT),,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Pre-Swing,LT,posterior,Pelvic obliquity (label RT),,0,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Pre-Swing,LT,posterior,Hip abduction L,L,1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Pre-Swing,LT,posterior,Hip abduction R,R,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Swing,LT,posterior,Trunk lateral flexion (label RT),,,Sign hidden under joint marker (magnitude 1),Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Swing,LT,posterior,Pelvic obliquity (label RT),,0,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Swing,LT,posterior,Hip abduction L,L,4,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Swing,LT,posterior,Hip abduction R,R,-2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Swing,LT,posterior,Trunk lateral flexion (label RT),,0,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Swing,LT,posterior,Pelvic obliquity (label RT),,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Swing,LT,posterior,Hip abduction L,L,2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Swing,LT,posterior,Hip abduction R,R,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Swing,LT,posterior,Trunk lateral flexion (label RT),,0,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Swing,LT,posterior,Pelvic obliquity (label RT),,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Swing,LT,posterior,Hip abduction L,L,0,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Swing,LT,posterior,Hip abduction R,R,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Contact,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Contact,RT,anterior,Hip abduction L,L,-3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Contact,RT,anterior,Hip abduction R,R,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Loading Response,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Loading Response,RT,anterior,Hip abduction L,L,1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Loading Response,RT,anterior,Hip abduction R,R,-3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Stance,RT,anterior,Trunk lateral flexion (label RT),,4,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Stance,RT,anterior,Hip abduction L,L,-2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Stance,RT,anterior,Hip abduction R,R,1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Stance,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Stance,RT,anterior,Hip abduction L,L,-3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Stance,RT,anterior,Hip abduction R,R,-2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Pre-Swing,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Pre-Swing,RT,anterior,Hip abduction L,L,-5,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Pre-Swing,RT,anterior,Hip abduction R,R,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Swing,RT,anterior,Trunk lateral flexion (label RT),,3,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Swing,RT,anterior,Hip abduction L,L,-5,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Initial Swing,RT,anterior,Hip abduction R,R,2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Swing,RT,anterior,Trunk lateral flexion (label RT),,2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Swing,RT,anterior,Hip abduction L,L,-2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Mid Swing,RT,anterior,Hip abduction R,R,2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Swing,RT,anterior,Trunk lateral flexion (label RT),,2,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Swing,RT,anterior,Hip abduction L,L,-1,,Mansfield_Eric_6_kmh_Schuh_2.pdf
+2 Dec 2026,6 km/h,Terminal Swing,RT,anterior,Hip abduction R,R,1,,Mansfield_Eric_6_kmh_Schuh_2.pdf

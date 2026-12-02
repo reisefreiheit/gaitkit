@@ -1,0 +1,29 @@
+name = "Gym, 21 Nov 2026 (10% incline, before stretching)"
+date = "2026-11-21"
+place = "Gym treadmill (Precor)"
+notes = "2.8 mph = 4.5 km/h at 10% incline, first thing in the morning before stretching. Front clip filmed in a mirror (handheld); rear clip from a phone on the floor."
+
+[[clip]]
+file = "videos/PXL_20261121_163845403.mp4"
+speed = "4.5 km/h"
+incline_pct = 10
+mirrored = true
+  [[clip.segment]]
+  view = "front"
+  start = 0.0
+  end = 9.8
+  [[clip.segment]]
+  view = "front"       # 9.8-10.8 s skipped: tracking glitch
+  start = 10.8
+  end = 15.1
+
+[[clip]]
+file = "videos/62269_1.mp4"
+speed = "4.5 km/h"
+incline_pct = 10
+crop = [380, 380, 400, 800]   # x, y, w, h: enlarges the subject, who is small in this clip
+roll_deg = 1.65               # camera tilt measured from the treadmill's rear edge
+  [[clip.segment]]
+  view = "rear"
+  start = 0.0
+  end = 34.3
