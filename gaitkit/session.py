@@ -77,12 +77,17 @@ def rows(sess: Session, results: dict) -> dict:
                 "Single support (15–45% of that leg's stride); dynamic only", tv)
         add("Stance foot distance from pelvis centre (% hip width)", g("stance_foot_dist", "L"), g("stance_foot_dist", "R"),
             "Smaller = pelvis more over that foot; sensitive to camera position", corr_label)
+        add("Hip abduction, stride mean (°)", g("hip_abd", "L"), g("hip_abd", "R"),
+            f"+ = abduction; thigh vs pelvis line, so camera tilt cancels; ±{1.96 * se('hip_abd_se'):.1f}° 95% per side; n={nL}/{nR} strides", corr_label)
+        add("Hip abduction, stance 0–60% (°)", g("hip_abd_stance", "L"), g("hip_abd_stance", "R"), "+ = abduction; that leg's stance", corr_label)
+        add("Hip abduction, swing 62–100% (°)", g("hip_abd_swing", "L"), g("hip_abd_swing", "R"), "+ = abduction; that leg's swing", corr_label)
         if len(vs) == 2:
             for v in vs:
                 if absolute:
                     add("Swing-side pelvis height, swing mean (°)", S[v]["L"]["hike_abs"], S[v]["R"]["hike_abs"], "Single view, before averaging (includes camera tilt)", v.capitalize() + " only")
                 add("Swing-side pelvis height, dynamic only (°)", S[v]["L"]["hike"], S[v]["R"]["hike"], "Single view, before averaging", v.capitalize() + " only")
                 add("Stance foot distance from pelvis centre (% hip width)", S[v]["L"]["stance_foot_dist"], S[v]["R"]["stance_foot_dist"], "Single view, before averaging", v.capitalize() + " only")
+                add("Hip abduction, stride mean (°)", S[v]["L"]["hip_abd"], S[v]["R"]["hip_abd"], f"Single view: biased by view-dependent effects, quote the averaged row; ±{1.96 * max(S[v][s]['hip_abd_se'] for s in 'LR'):.1f}° 95% per side", v.capitalize() + " only")
         for kind, key in (("absolute", "curves_abs"), ("dynamic", "curves")):
             if kind == "absolute" and not absolute:
                 continue
