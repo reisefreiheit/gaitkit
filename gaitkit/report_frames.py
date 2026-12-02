@@ -24,10 +24,24 @@ def extract_frames(pdf: Path, out_dir: Path) -> list[Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
     doc = fitz.open(pdf); paths = []
     for page in doc:
+        # The PDF stores images in no particular order: place each by where it sits on the page
+        # (rows top to bottom, then left to right) so frames line up with the phase headers.
+        placed = []
         for img in page.get_images(full=True):
-            pix = fitz.Pixmap(doc, img[0])
-            if (pix.width, pix.height) != (720, 1280):
+            if (img[2], img[3]) != (720, 1280):
                 continue
+            for r in page.get_image_rects(img[0]):
+                placed.append((r.y0, r.x0, img[0]))
+        placed.sort()
+        rows: list[list] = []
+        for y, x, xref in placed:
+            if rows and y - rows[-1][0][0] < 50:
+                rows[-1].append((y, x, xref))
+            else:
+                rows.append([(y, x, xref)])
+        ordered = [xref for row in rows for _, _, xref in sorted(row, key=lambda t: t[1])]
+        for xref in ordered:
+            pix = fitz.Pixmap(doc, xref)
             if pix.n > 3:
                 pix = fitz.Pixmap(fitz.csRGB, pix)
             p = out_dir / f"frame_{len(paths):02d}.png"; pix.save(p); paths.append(p)
