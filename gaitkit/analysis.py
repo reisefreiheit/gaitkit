@@ -20,6 +20,14 @@ Conventions
 - Trunk lean toward stance leg: shoulder-centre vs hip-centre angle, detrended like the pelvis,
   averaged over 15-45% of that leg's stride (single support).
 - Stance-foot distance: |ankle x - pelvis-centre x| at 30% of the leg's stride, in % of hip width.
+- Hip abduction: frontal-plane angle of the thigh (hip -> knee) from the pelvis line's downward normal,
+  + = knee away from the midline (abduction), - = adduction. A relative angle (both lines rotate with the
+  camera), so camera roll cancels within a single view. Other view-dependent biases do NOT cancel (where the
+  hip keypoints land under clothing seen from behind vs in front, perspective, pelvic rotation): in the
+  clinic sessions the rear and front L-R differ by up to ~3 deg and can move in opposite directions between
+  sessions, so quote the rear+front average and treat single-view values as rough. Reported
+  per leg as the mean over that leg's own stride, and over its stance (0-60%) and swing (62-100%). With the
+  thighs hanging straight down, a pelvis that is higher on one side reads as adduction on that side.
 """
 from __future__ import annotations
 from dataclasses import dataclass, field
@@ -42,6 +50,8 @@ class ViewCycles:
     static: float = float("nan")              # mean raw obliquity over the used frames (+ = left higher)
     trunk: dict = field(default_factory=dict)
     dist: dict = field(default_factory=dict)  # side -> (n,)
+    abd: dict = field(default_factory=dict)   # side -> (n, 101) hip abduction of that leg over its own stride
+    abd_other: dict = field(default_factory=dict)  # side -> (n, 101) the OTHER leg's hip abduction over this leg's stride
     n_frames_used: int = 0
 
 
@@ -68,6 +78,12 @@ def cycles_for_view(B: dict, good: np.ndarray, view: str, mirrored: bool, fps: i
     obl_d = obl - uniform_filter1d(obl, period, mode="nearest")
     trunk = fl * np.degrees(np.arctan2(sc[:, 0] - pc[:, 0], pc[:, 1] - sc[:, 1]))  # + = toward subject's right
     trunk_d = trunk - uniform_filter1d(trunk, period, mode="nearest")
+    u = LH - RH; u = u / np.linalg.norm(u, axis=1, keepdims=True)          # unit vector toward subject's left
+    nrm = np.c_[-u[:, 1], u[:, 0]]; nrm = nrm * np.sign(nrm[:, 1:2])        # pelvis-line normal, pointing down
+    abd = {}
+    for s_, lat in (("L", u), ("R", -u)):
+        th = B[s_]["K"] - B[s_]["H"]
+        abd[s_] = np.degrees(np.arctan2((th * lat).sum(1), (th * nrm).sum(1)))
     vc = ViewCycles(view=view, period=period, n_frames_used=int(good.sum()), static=float(np.nanmean(obl[good])))
     prom = 0.08 * np.nanmedian(hw[good])
     for s in "LR":
@@ -75,16 +91,19 @@ def cycles_for_view(B: dict, good: np.ndarray, view: str, mirrored: bool, fps: i
         sig = ya if view == "front" else -ya
         sig = np.where(good, sig, np.nanmin(sig[good]))
         hs, _ = find_peaks(sig, distance=int(period * 0.7), prominence=prom)
-        O, OR, T, D = [], [], [], []
+        O, OR, T, D, AB, ABo = [], [], [], [], [], []
+        o_ = "R" if s == "L" else "L"
         for a, b in zip(hs[:-1], hs[1:]):
             if not (0.7 * period < b - a < 1.3 * period) or not good[a:b + 1].all():
                 continue
             L = b - a; x = np.linspace(0, L, 101); t = np.arange(L + 1)
             O.append(np.interp(x, t, obl_d[a:b + 1])); OR.append(np.interp(x, t, obl[a:b + 1]))
             T.append(np.interp(x, t, trunk_d[a:b + 1]))
+            AB.append(np.interp(x, t, abd[s][a:b + 1])); ABo.append(np.interp(x, t, abd[o_][a:b + 1]))
             m = a + int(MIDSTANCE * L)
             D.append(abs(B[s]["A"][m, 0] - pc[m, 0]) / hw[m] * 100)
         vc.obl[s] = np.array(O); vc.obl_raw[s] = np.array(OR); vc.trunk[s] = np.array(T); vc.dist[s] = np.array(D)
+        vc.abd[s] = np.array(AB).reshape(-1, 101); vc.abd_other[s] = np.array(ABo).reshape(-1, 101)
     return vc
 
 
@@ -99,6 +118,7 @@ def merge(vcs: list[ViewCycles]) -> ViewCycles:
         out.obl[s] = np.concatenate([v.obl[s] for v in vcs if len(v.obl[s])]) if any(len(v.obl[s]) for v in vcs) else np.zeros((0, 101))
         out.trunk[s] = np.concatenate([v.trunk[s] for v in vcs if len(v.trunk[s])]) if any(len(v.trunk[s]) for v in vcs) else np.zeros((0, 101))
         out.dist[s] = np.concatenate([v.dist[s] for v in vcs])
+        out.abd[s] = cat([v.abd[s] for v in vcs]); out.abd_other[s] = cat([v.abd_other[s] for v in vcs])
     return out
 
 
@@ -122,6 +142,10 @@ def summarise(vc: ViewCycles) -> dict:
                       hike_abs_se=float(est_a.std(ddof=1) / np.sqrt(len(est_a))),
                       trunk_to_stance=float(tl.mean()),
                       stance_foot_dist=float(vc.dist[s].mean()),
+                      hip_abd=float(vc.abd[s].mean()),
+                      hip_abd_se=float(vc.abd[s].mean(1).std(ddof=1) / np.sqrt(len(vc.abd[s]))),
+                      hip_abd_stance=float(vc.abd[s][:, :61].mean()),
+                      hip_abd_swing=float(vc.abd[s][:, SWING[0]:SWING[1] + 1].mean()),
                       n=int(len(own)))
     out["static"] = vc.static
     return out

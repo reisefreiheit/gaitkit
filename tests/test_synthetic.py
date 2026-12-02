@@ -16,7 +16,9 @@ from gaitkit.timing import timing
 FPS, P, N = 30, 33.0, 420
 
 
-def walker(view, static=0.0, hike_L=0.0, hike_R=0.0, roll=0.0, mirrored=False):
+def walker(view, static=0.0, hike_L=0.0, hike_R=0.0, roll=0.0, mirrored=False, abd_L=0.0, abd_R=0.0, vertical_thighs=False):
+    """abd_L/abd_R: hip abduction (deg, + = knee away from midline) relative to the pelvis-line normal.
+    vertical_thighs: thighs hang straight down in the image instead (so a pelvic tilt shows as hip ab/adduction)."""
     t = np.arange(N)
     phL = (t / P) % 1.0; phR = (t / P + 0.5) % 1.0
     win = lambda ph: np.where((ph > 0.62), np.sin(np.pi * (ph - 0.62) / 0.38) ** 2, 0.0)   # swing bump
@@ -32,6 +34,13 @@ def walker(view, static=0.0, hike_L=0.0, hike_R=0.0, roll=0.0, mirrored=False):
         ay = 900 + (-30 if view == "rear" else 30) * np.cos(2 * np.pi * ph)
         P_[side] = dict(H=np.c_[np.full(N, hx), hy], A=np.c_[np.full(N, hx), ay],
                         K=np.c_[np.full(N, hx), (hy + ay) / 2], S=np.c_[np.full(N, hx), hy - 300])
+    if not vertical_thighs:
+        # knee = hip + 200 px along the pelvis's downward normal, rotated by the abduction angle toward lateral
+        u = P_["L"]["H"] - P_["R"]["H"]; u = u / np.linalg.norm(u, axis=1, keepdims=True)   # toward subject's left
+        nrm = np.c_[-u[:, 1], u[:, 0]]; nrm *= np.sign(nrm[:, 1:2])                         # pelvis normal, pointing down
+        for side, lat, ab in (("L", u, abd_L), ("R", -u, abd_R)):
+            a = np.radians(ab)
+            P_[side]["K"] = P_[side]["H"] + 200 * (np.cos(a) * nrm + np.sin(a) * lat)
     th = np.radians(roll); R = np.array([[np.cos(th), -np.sin(th)], [np.sin(th), np.cos(th)]])
     kp = np.zeros((N, 17, 3)); kp[:, :, 2] = 1.0
     idx = {"L": dict(S=5, H=11, K=13, A=15), "R": dict(S=6, H=12, K=14, A=16)}
@@ -98,3 +107,18 @@ def test_symmetric_timing():
     t = timing([(B["L"]["A"][:, 1], B["R"]["A"][:, 1])], FPS)
     assert t["stride_ms"] == pytest.approx(P / FPS * 1000, rel=0.02)
     assert abs(t["step_diff_pct"]) < 1.0
+
+
+def test_hip_abduction_recovered_in_every_view_and_unaffected_by_roll():
+    for view, mir in (("rear", False), ("front", False), ("front", True)):
+        for roll in (0.0, 3.0):
+            S = summarise(run(view, mirrored=mir, abd_L=4.0, abd_R=-1.0, static=1.0, roll=roll)[0])
+            assert S["L"]["hip_abd"] == pytest.approx(4.0, abs=0.05), (view, mir, roll)
+            assert S["R"]["hip_abd"] == pytest.approx(-1.0, abs=0.05), (view, mir, roll)
+
+
+def test_pelvic_tilt_with_vertical_thighs_reads_as_adduction_on_the_high_side():
+    # left hip 2 deg higher, thighs hanging straight down: left hip adducted, right abducted (Trendelenburg sign)
+    S = summarise(run("rear", static=2.0, vertical_thighs=True)[0])
+    assert S["L"]["hip_abd"] == pytest.approx(-2.0, abs=0.1)
+    assert S["R"]["hip_abd"] == pytest.approx(2.0, abs=0.1)
